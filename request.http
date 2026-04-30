@@ -1,0 +1,34 @@
+
+@baseUrlCaballo = http://localhost:5001
+@baseUrlEstado = http://localhost:5002
+
+### =========================
+### Health check caballo
+### =========================
+GET {{baseUrlCaballo}}/health/check
+Accept: application/json
+
+### =========================
+### Health check estado
+### =========================
+GET {{baseUrlEstado}}/health/check
+Accept: application/json
+
+### =========================
+### Get all caballos
+### =========================
+GET {{baseUrlCaballo}}/caballos/4
+Accept: application/json
+
+### =========================
+### Get all estados
+### =========================
+GET {{baseUrlEstado}}/status
+Accept: application/json
+
+### =========================
+### Get all estados
+### =========================
+GET {{baseUrlEstado}}/status/4
+Accept: application/json
+
